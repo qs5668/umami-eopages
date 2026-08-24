@@ -1,0 +1,13 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "outputDir": ".next",
+  "installCommand": "pnpm install",
+  "nodeVersion": "18.18.0",
+  "env": {
+    "DATABASE_URL": "",
+    "HASH_SALT": "",
+    "REDIS_URL": "",
+    "DISABLE_TELEMETRY": "true"
+  }
+}

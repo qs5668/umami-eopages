@@ -173,7 +173,8 @@ export default {
     defaultLocale,
   },
   basePath,
-  output: 'standalone',
+  // EdgeOne Pages 全栈模式：移除 standalone，使用默认输出
+  // output: 'standalone',
   eslint: {
     ignoreDuringBuilds: true,
   },
